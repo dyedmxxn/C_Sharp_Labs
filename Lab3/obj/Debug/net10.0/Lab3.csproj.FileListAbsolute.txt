@@ -1,0 +1,14 @@
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/bin/Debug/net10.0/Lab3
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/bin/Debug/net10.0/Lab3.deps.json
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/bin/Debug/net10.0/Lab3.runtimeconfig.json
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/bin/Debug/net10.0/Lab3.dll
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/bin/Debug/net10.0/Lab3.pdb
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/Lab3.GeneratedMSBuildEditorConfig.editorconfig
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/Lab3.AssemblyInfoInputs.cache
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/Lab3.AssemblyInfo.cs
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/Lab3.csproj.CoreCompileInputs.cache
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/Lab3.dll
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/refint/Lab3.dll
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/Lab3.pdb
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/Lab3.genruntimeconfig.cache
+/home/dyedmxxn/RiderProjects/Lab3/Lab3/obj/Debug/net10.0/ref/Lab3.dll
